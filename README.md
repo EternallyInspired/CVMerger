@@ -1,2 +1,2 @@
 # CVMixer
-A Django app that maps job requirements to exact CV evidence
+An app that merges parts of your other cv into a new cv, based on job requirements.
