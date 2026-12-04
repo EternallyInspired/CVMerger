@@ -1,2 +1,2 @@
 # CVMixer
-An app that merges parts of your other cv into a new cv, based on job requirements.
+An app that tailors your CV to a job advertisements, based on skills shown in your other cvs.
