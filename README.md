@@ -13,7 +13,7 @@ This is achieved by matching job advertisements with the user's job profile.
 ## Data to store
 - **Profile:** skills and examples, experience, education, qualities, interests, career goals. 
 - **Job listing:** title, employer, description, location, source, original URL, date added.
-- **Recommendation:** profile, job listing, fit evidence, possible gaps, explanation, user feedback.
+- **Recommendation:** job listing, fit evidence, explanation, feedback.
 
 ## Technical approach
 
