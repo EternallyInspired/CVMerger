@@ -6,8 +6,9 @@ This is achieved by matching job advertisements with the user's job profile.
 ## How it works
 1. User uploaded cover letters, cvs and LinkedIn.
 2. The app creates a profile for the user from the uploaded information with skills, experience, education, career goals.
-3. It searches with job listings, and compares their description similar to their personal profile, .
-5. The app returns recommended jobs, with evidence and reason of suitablity. 
+3. The user specifies his work preferences and location into the app.
+4. Within the user's query, This system searches for job listings with descriptions similar to their personal profile using an LLM.
+5. The app returns some recommended jobs to the user, with evidence and explanation of suitablity. 
 
 
 ## Data to store
