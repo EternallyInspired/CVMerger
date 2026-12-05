@@ -1,16 +1,13 @@
-# CVMixer
-An app that finds job listings which match your job profile.
 
+The aim is to find and recommend jobs which the user would be a suitable candidate for.
+This is achieved by matching job advertisements with the user's job profile.
 
-## Approach
-System populates profile with skills, experience, education, career goals.
-It will look for job listings with descriptions which the user would be suited for, then returns recommendations with clear explanations of why suitable.
 
 ## First user flow
 1. User uploaded cover letters, cvs and LinkedIn.
-2. The app populates the user's profile from information in user's files.
-3. The app compares it with job listings.
-4. The app shows recommended jobs, evidence of fit, possible gaps, and links to the original listings.
+2. The app creates a profile for the user from the uploaded information with skills, experience, education, career goals.
+3. It searches with job listings, and compares their description similar to their personal profile, .
+5. The app returns recommended jobs, with evidence and reason of suitablity. 
 
 
 ## Data to store
