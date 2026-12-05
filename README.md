@@ -7,11 +7,10 @@ System populates profile with skills, experience, education, career goals.
 It will look for job listings with descriptions which the user would be suited for, then returns recommendations with clear explanations of why suitable.
 
 ## First user flow
-1. The user enters skills and 
-2. The app saves the profile.
-3. The app compares it with a small collection of job listings.
+1. User uploaded cover letters, cvs and LinkedIn.
+2. The app populates the user's profile from information in user's files.
+3. The app compares it with job listings.
 4. The app shows recommended jobs, evidence of fit, possible gaps, and links to the original listings.
-5. The user can mark recommendations useful or irrelevant.
 
 
 ## Data to store
