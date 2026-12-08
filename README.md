@@ -14,8 +14,12 @@ This is achieved by matching job advertisements with the user's job profile.
 ## Data to store
 - **Profile:** skills and examples, experience, education, qualities, interests, career goals. 
 - **Job listing:** title, employer, description, location, source, original URL, date added.
-- **Recommendation:** Profile phrase listing phras,e fit evidence, explanation, feedback.
+- 
+- **Recommendation:** CV passage, listing phrase fit evidence, explanation, feedback.
 
+- **SkillPassage:** ID, Document, bullet, phrases.
+
+  
 ## Technical approach
 
 
