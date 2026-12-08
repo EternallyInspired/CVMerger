@@ -15,9 +15,9 @@ This is achieved by matching job advertisements with the user's job profile.
 - **Profile:** skills and examples, experience, education, qualities, interests, career goals. 
 - **Job listing:** title, employer, description, location, source, original URL, date added.
 - 
-- **Recommendation:** skillPassage, Requirement, experiencePassage, matchExtent, action?.
+- **Recommendation:** Document, Section, text, Requirement, matchingPhrases?.
 
-- **skillPassage:** ID, Document, bullet, phrases.
+- **skillPassage:** ID, .
 - ExperiencePassage?
 
   
