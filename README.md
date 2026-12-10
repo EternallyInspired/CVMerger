@@ -1,14 +1,16 @@
-CVMerger helps job seekers tailor their CV to a job by finding relevant skills and experience in CVs they’ve already written. It starts with your latest CV and uses it for details such as employers, job titles, and dates.
 
-## Planned workflow
+CVMerger helps job seekers tailor their CV to a job by finding relevant skills and experience in CVs they’ve already written. 
 
-1. Start with a job description and choose which of your CVs to draw from.
+This is an LLM-powered web application intended as a learning and portfolio project.
+
+## Features 
+1. Start with a job description and choose which of your CVs to draw from for the personal statement. It will take contacts and education from your latest CV 
 2. See which skills the job calls for and which examples from your experience are most relevant. CVMixer suggests what to add, strengthen, or trim in your latest CV.
 3. Review the suggestions, choose what to use, and make any final edits. Keep a record of your experience for future applications.
 
-## Current status
+## Scope and Roadmap 
+At the moment, the tailoring is for skills only. In the future it will expand to cover experience.
 
-This Django learning and portfolio project is in early development. The CV upload page and database has been built,. Suggestions and draft editing are in progress.
 
 
 
