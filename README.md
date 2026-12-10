@@ -1,6 +1,5 @@
 
 CVMerger helps job seekers tailor their CV to a job by finding relevant skills and experience in CVs they’ve already written. 
-
 This is an LLM-powered web application intended as a learning and portfolio project.
 
 ## Features 
